@@ -12,7 +12,7 @@ Because this is multiplatform, I'm not working with resource files that are load
 
 - Country class to represent countries. Has all the common ISO 3166 codes. Based on [this project](https://github.com/lukes/ISO-3166-Countries-with-Regional-Codes). My intention is to copy upstream changes if/when they happen. Note. this data set is licensed under Creative Commons Attribution-ShareAlike 4.0 International License. 
 - Additional flag and phone dial prefix extension properties added via alpha2 code via this [gist](https://gist.github.com/devhammed/78cfbee0c36dfdaa4fce7e79c0d39208)
-- Language class for resolving ISO 639-2 and 639-3 languages by their 2/3 letter code. Uses [this](https://github.com/freearhey/iso-639-3/blob/master/index.json) for ISO 639-2 and (this)[https://github.com/freearhey/iso-639-3] for some more obscure iso-639-3 languages.
+- Language class for resolving two- and three-letter codes from ISO 639 Sets 1, 2, and 3. The bundled definitions track the Library of Congress and SIL, with updated Set 3 labels from IANA. Previously supported codes remain available where they do not conflict with current assignments.
 - Language search on name and codes. Also supports fuzzy search via a boolean fuzzy parameter. 
 - Continent code support via a simple enum. You can lookup the `continent` for a `Country` via an extension function. Continents have a list of regions they cover. Note. this has some interesting corner cases with e.g. Turkey and Russia having parts in Asia and Europe.
 

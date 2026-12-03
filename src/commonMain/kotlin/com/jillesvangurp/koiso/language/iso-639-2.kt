@@ -1,6 +1,7 @@
 package com.jillesvangurp.koiso.language
 
-// sourced from https://github.com/ISO639/2
+// Originally sourced from https://github.com/ISO639/2
+// Code updates from https://loc.gov/standards/iso639-2/php/code_changes.php
 internal val iso639_2 ="""
 {
 	"aar":
@@ -1177,6 +1178,15 @@ internal val iso639_2 ="""
 			"Chamic Languages"
 		]
 	},
+	"cnr":
+	{
+		"english": [
+			"Montenegrin"
+		],
+		"native": [
+			"Crnogorski"
+		]
+	},
 	"cop":
 	{
 		"english": [
@@ -1409,6 +1419,7 @@ internal val iso639_2 ="""
 	"dgr":
 	{
 		"english": [
+			"Tlicho",
 			"Dogrib"
 		],
 		"native": [
@@ -3491,10 +3502,10 @@ internal val iso639_2 ="""
 	"lui":
 	{
 		"english": [
-			"Luiseno"
+			"Luiseño"
 		],
 		"native": [
-			"Luiseno"
+			"Luiseño"
 		]
 	},
 	"lun":
@@ -4123,6 +4134,7 @@ internal val iso639_2 ="""
 	{
 		"english": [
 			"Nepal Bhasa",
+			"Newar",
 			"Newari"
 		],
 		"native": [

@@ -1,5 +1,8 @@
 package com.jillesvangurp.koiso.language
 
+// Current assignments are checked against https://iso639-3.sil.org/.
+// Refreshed labels come from the IANA Language Subtag Registry (CC0).
+// Previously published records remain for compatibility. The last row for each code takes precedence.
 val iso639_3 = """
 [
   {
@@ -116,6 +119,10 @@ val iso639_3 = """
   },
   {
     "name": "Abaga",
+    "code": "abg"
+  },
+  {
+    "name": "Wagama",
     "code": "abg"
   },
   {
@@ -391,11 +398,11 @@ val iso639_3 = """
     "code": "aed"
   },
   {
-    "name": "Northeast Pashai",
+    "name": "Northeast Pashayi",
     "code": "aee"
   },
   {
-    "name": "Northeast Pashayi",
+    "name": "Northeast Pashai",
     "code": "aee"
   },
   {
@@ -463,11 +470,11 @@ val iso639_3 = """
     "code": "afh"
   },
   {
-    "name": "Akrukay",
+    "name": "Chini",
     "code": "afi"
   },
   {
-    "name": "Chini",
+    "name": "Akrukay",
     "code": "afi"
   },
   {
@@ -771,6 +778,10 @@ val iso639_3 = """
     "code": "ajp"
   },
   {
+    "name": "Algerian Jewish Sign Language",
+    "code": "ajs"
+  },
+  {
     "name": "Judeo-Tunisian Arabic",
     "code": "ajt"
   },
@@ -963,11 +974,11 @@ val iso639_3 = """
     "code": "alu"
   },
   {
-    "name": "Alaba-K’abeena",
+    "name": "Wanbasana",
     "code": "alw"
   },
   {
-    "name": "Wanbasana",
+    "name": "Alaba-K’abeena",
     "code": "alw"
   },
   {
@@ -1159,11 +1170,11 @@ val iso639_3 = """
     "code": "ans"
   },
   {
-    "name": "Antakarinya",
+    "name": "Antikarinya",
     "code": "ant"
   },
   {
-    "name": "Antikarinya",
+    "name": "Antakarinya",
     "code": "ant"
   },
   {
@@ -1276,6 +1287,10 @@ val iso639_3 = """
   },
   {
     "name": "North Levantine Arabic",
+    "code": "apc"
+  },
+  {
+    "name": "Levantine Arabic",
     "code": "apc"
   },
   {
@@ -1531,11 +1546,11 @@ val iso639_3 = """
     "code": "ase"
   },
   {
-    "name": "Auslan",
+    "name": "Australian Sign Language",
     "code": "asf"
   },
   {
-    "name": "Australian Sign Language",
+    "name": "Auslan",
     "code": "asf"
   },
   {
@@ -1591,10 +1606,6 @@ val iso639_3 = """
     "code": "ass"
   },
   {
-    "name": "Asturian",
-    "code": "ast"
-  },
-  {
     "name": "Asturleonese",
     "code": "ast"
   },
@@ -1607,6 +1618,10 @@ val iso639_3 = """
     "code": "ast"
   },
   {
+    "name": "Asturian",
+    "code": "ast"
+  },
+  {
     "name": "Tocantins Asurini",
     "code": "asu"
   },
@@ -1616,6 +1631,10 @@ val iso639_3 = """
   },
   {
     "name": "Australian Aborigines Sign Language",
+    "code": "asw"
+  },
+  {
+    "name": "Australian Indigenous Sign Languages",
     "code": "asw"
   },
   {
@@ -1648,6 +1667,10 @@ val iso639_3 = """
   },
   {
     "name": "Atemble",
+    "code": "ate"
+  },
+  {
+    "name": "Mand",
     "code": "ate"
   },
   {
@@ -1783,11 +1806,11 @@ val iso639_3 = """
     "code": "aup"
   },
   {
-    "name": "Anus",
+    "name": "Korur",
     "code": "auq"
   },
   {
-    "name": "Korur",
+    "name": "Anus",
     "code": "auq"
   },
   {
@@ -2623,11 +2646,11 @@ val iso639_3 = """
     "code": "bfd"
   },
   {
-    "name": "Betaf",
+    "name": "Tena",
     "code": "bfe"
   },
   {
-    "name": "Tena",
+    "name": "Betaf",
     "code": "bfe"
   },
   {
@@ -2747,11 +2770,11 @@ val iso639_3 = """
     "code": "bgj"
   },
   {
-    "name": "Bit",
+    "name": "Buxinhua",
     "code": "bgk"
   },
   {
-    "name": "Buxinhua",
+    "name": "Bit",
     "code": "bgk"
   },
   {
@@ -2951,11 +2974,11 @@ val iso639_3 = """
     "code": "bim"
   },
   {
-    "name": "Bini",
+    "name": "Edo",
     "code": "bin"
   },
   {
-    "name": "Edo",
+    "name": "Bini",
     "code": "bin"
   },
   {
@@ -3111,11 +3134,11 @@ val iso639_3 = """
     "code": "bkc"
   },
   {
-    "name": "Binukid",
+    "name": "Talaandig",
     "code": "bkd"
   },
   {
-    "name": "Talaandig",
+    "name": "Binukid",
     "code": "bkd"
   },
   {
@@ -3487,11 +3510,11 @@ val iso639_3 = """
     "code": "bnv"
   },
   {
-    "name": "Bonerif",
+    "name": "Edwas",
     "code": "bnv"
   },
   {
-    "name": "Edwas",
+    "name": "Bonerif",
     "code": "bnv"
   },
   {
@@ -3524,6 +3547,10 @@ val iso639_3 = """
   },
   {
     "name": "Mundabli",
+    "code": "boe"
+  },
+  {
+    "name": "Mundabli-Mufu",
     "code": "boe"
   },
   {
@@ -3613,6 +3640,10 @@ val iso639_3 = """
   {
     "name": "Daakaka",
     "code": "bpa"
+  },
+  {
+    "name": "Mbuk",
+    "code": "bpc"
   },
   {
     "name": "Banda-Banda",
@@ -3715,11 +3746,11 @@ val iso639_3 = """
     "code": "bqb"
   },
   {
-    "name": "Boko (Benin)",
+    "name": "Boo",
     "code": "bqc"
   },
   {
-    "name": "Boo",
+    "name": "Boko (Benin)",
     "code": "bqc"
   },
   {
@@ -3752,6 +3783,10 @@ val iso639_3 = """
   },
   {
     "name": "Bilakura",
+    "code": "bql"
+  },
+  {
+    "name": "Karian",
     "code": "bql"
   },
   {
@@ -3820,6 +3855,10 @@ val iso639_3 = """
   },
   {
     "name": "Lave",
+    "code": "brb"
+  },
+  {
+    "name": "Brao",
     "code": "brb"
   },
   {
@@ -3927,11 +3966,11 @@ val iso639_3 = """
     "code": "bsb"
   },
   {
-    "name": "Bassari",
+    "name": "Oniyan",
     "code": "bsc"
   },
   {
-    "name": "Oniyan",
+    "name": "Bassari",
     "code": "bsc"
   },
   {
@@ -4435,11 +4474,11 @@ val iso639_3 = """
     "code": "bxe"
   },
   {
-    "name": "Bilur",
+    "name": "Minigir",
     "code": "bxf"
   },
   {
-    "name": "Minigir",
+    "name": "Bilur",
     "code": "bxf"
   },
   {
@@ -4459,11 +4498,11 @@ val iso639_3 = """
     "code": "bxj"
   },
   {
-    "name": "Bukusu",
+    "name": "Lubukusu",
     "code": "bxk"
   },
   {
-    "name": "Lubukusu",
+    "name": "Bukusu",
     "code": "bxk"
   },
   {
@@ -4567,11 +4606,11 @@ val iso639_3 = """
     "code": "bym"
   },
   {
-    "name": "Bilin",
+    "name": "Blin",
     "code": "byn"
   },
   {
-    "name": "Blin",
+    "name": "Bilin",
     "code": "byn"
   },
   {
@@ -4587,11 +4626,11 @@ val iso639_3 = """
     "code": "byq"
   },
   {
-    "name": "Baruya",
+    "name": "Yipma",
     "code": "byr"
   },
   {
-    "name": "Yipma",
+    "name": "Baruya",
     "code": "byr"
   },
   {
@@ -4803,11 +4842,11 @@ val iso639_3 = """
     "code": "cas"
   },
   {
-    "name": "Catalan",
+    "name": "Valencian",
     "code": "cat"
   },
   {
-    "name": "Valencian",
+    "name": "Catalan",
     "code": "cat"
   },
   {
@@ -5035,6 +5074,10 @@ val iso639_3 = """
     "code": "cey"
   },
   {
+    "name": "Laoktu Chin",
+    "code": "cey"
+  },
+  {
     "name": "Dijim-Bwilim",
     "code": "cfa"
   },
@@ -5123,11 +5166,11 @@ val iso639_3 = """
     "code": "cho"
   },
   {
-    "name": "Chipewyan",
+    "name": "Dene Suline",
     "code": "chp"
   },
   {
-    "name": "Dene Suline",
+    "name": "Chipewyan",
     "code": "chp"
   },
   {
@@ -5143,10 +5186,6 @@ val iso639_3 = """
     "code": "cht"
   },
   {
-    "name": "Church Slavic",
-    "code": "chu"
-  },
-  {
     "name": "Church Slavonic",
     "code": "chu"
   },
@@ -5160,6 +5199,10 @@ val iso639_3 = """
   },
   {
     "name": "Old Slavonic",
+    "code": "chu"
+  },
+  {
+    "name": "Church Slavic",
     "code": "chu"
   },
   {
@@ -5391,8 +5434,16 @@ val iso639_3 = """
     "code": "clm"
   },
   {
+    "name": "Klallam",
+    "code": "clm"
+  },
+  {
     "name": "Lowland Oaxaca Chontal",
     "code": "clo"
+  },
+  {
+    "name": "Classical Sanskrit",
+    "code": "cls"
   },
   {
     "name": "Lautu Chin",
@@ -5495,12 +5546,16 @@ val iso639_3 = """
     "code": "cno"
   },
   {
+    "name": "Northern Pinghua",
+    "code": "cnp"
+  },
+  {
     "name": "Northern Ping Chinese",
     "code": "cnp"
   },
   {
-    "name": "Northern Pinghua",
-    "code": "cnp"
+    "name": "Chung",
+    "code": "cnq"
   },
   {
     "name": "Montenegrin",
@@ -5703,11 +5758,11 @@ val iso639_3 = """
     "code": "crg"
   },
   {
-    "name": "Crimean Tatar",
+    "name": "Crimean Turkish",
     "code": "crh"
   },
   {
-    "name": "Crimean Turkish",
+    "name": "Crimean Tatar",
     "code": "crh"
   },
   {
@@ -5783,15 +5838,15 @@ val iso639_3 = """
     "code": "csb"
   },
   {
-    "name": "Catalan Sign Language",
-    "code": "csc"
-  },
-  {
     "name": "Lengua de señas catalana",
     "code": "csc"
   },
   {
     "name": "Llengua de Signes Catalana",
+    "code": "csc"
+  },
+  {
+    "name": "Catalan Sign Language",
     "code": "csc"
   },
   {
@@ -5839,19 +5894,19 @@ val iso639_3 = """
     "code": "csn"
   },
   {
-    "name": "Sochiapam Chinantec",
-    "code": "cso"
-  },
-  {
     "name": "Sochiapan Chinantec",
     "code": "cso"
   },
   {
-    "name": "Southern Ping Chinese",
-    "code": "csp"
+    "name": "Sochiapam Chinantec",
+    "code": "cso"
   },
   {
     "name": "Southern Pinghua",
+    "code": "csp"
+  },
+  {
+    "name": "Southern Ping Chinese",
     "code": "csp"
   },
   {
@@ -5975,11 +6030,11 @@ val iso639_3 = """
     "code": "cug"
   },
   {
-    "name": "Chuka",
+    "name": "Gichuka",
     "code": "cuh"
   },
   {
-    "name": "Gichuka",
+    "name": "Chuka",
     "code": "cuh"
   },
   {
@@ -5995,11 +6050,11 @@ val iso639_3 = """
     "code": "cuk"
   },
   {
-    "name": "Culina",
+    "name": "Kulina",
     "code": "cul"
   },
   {
-    "name": "Kulina",
+    "name": "Culina",
     "code": "cul"
   },
   {
@@ -6077,6 +6132,10 @@ val iso639_3 = """
   {
     "name": "Kuwaataay",
     "code": "cwt"
+  },
+  {
+    "name": "Cha'ari",
+    "code": "cxh"
   },
   {
     "name": "Nopala Chatino",
@@ -6200,6 +6259,10 @@ val iso639_3 = """
   },
   {
     "name": "Dao",
+    "code": "daz"
+  },
+  {
+    "name": "Moi-Wadea",
     "code": "daz"
   },
   {
@@ -6379,6 +6442,10 @@ val iso639_3 = """
     "code": "den"
   },
   {
+    "name": "Slavey",
+    "code": "den"
+  },
+  {
     "name": "Pidgin Delaware",
     "code": "dep"
   },
@@ -6427,6 +6494,10 @@ val iso639_3 = """
     "code": "dge"
   },
   {
+    "name": "Degenang",
+    "code": "dge"
+  },
+  {
     "name": "Doga",
     "code": "dgg"
   },
@@ -6443,11 +6514,11 @@ val iso639_3 = """
     "code": "dgk"
   },
   {
-    "name": "Andaandi",
+    "name": "Dongolawi",
     "code": "dgl"
   },
   {
-    "name": "Dongolawi",
+    "name": "Andaandi",
     "code": "dgl"
   },
   {
@@ -6464,6 +6535,10 @@ val iso639_3 = """
   },
   {
     "name": "Tłı̨chǫ",
+    "code": "dgr"
+  },
+  {
+    "name": "Tlicho",
     "code": "dgr"
   },
   {
@@ -6495,11 +6570,11 @@ val iso639_3 = """
     "code": "dhg"
   },
   {
-    "name": "Dhangu-Djangu",
+    "name": "Djangu",
     "code": "dhg"
   },
   {
-    "name": "Djangu",
+    "name": "Dhangu-Djangu",
     "code": "dhg"
   },
   {
@@ -6535,11 +6610,11 @@ val iso639_3 = """
     "code": "dhu"
   },
   {
-    "name": "Dehu",
+    "name": "Drehu",
     "code": "dhv"
   },
   {
-    "name": "Drehu",
+    "name": "Dehu",
     "code": "dhv"
   },
   {
@@ -6567,11 +6642,11 @@ val iso639_3 = """
     "code": "did"
   },
   {
-    "name": "Dieri",
+    "name": "Diyari",
     "code": "dif"
   },
   {
-    "name": "Diyari",
+    "name": "Dieri",
     "code": "dif"
   },
   {
@@ -6635,15 +6710,15 @@ val iso639_3 = """
     "code": "diu"
   },
   {
-    "name": "Dhivehi",
-    "code": "div"
-  },
-  {
     "name": "Divehi",
     "code": "div"
   },
   {
     "name": "Maldivian",
+    "code": "div"
+  },
+  {
+    "name": "Dhivehi",
     "code": "div"
   },
   {
@@ -6675,11 +6750,11 @@ val iso639_3 = """
     "code": "djc"
   },
   {
-    "name": "Djamindjung",
+    "name": "Ngaliwurru",
     "code": "djd"
   },
   {
-    "name": "Ngaliwurru",
+    "name": "Djamindjung",
     "code": "djd"
   },
   {
@@ -6703,11 +6778,11 @@ val iso639_3 = """
     "code": "djk"
   },
   {
-    "name": "Eastern Maroon Creole",
+    "name": "Nenge",
     "code": "djk"
   },
   {
-    "name": "Nenge",
+    "name": "Eastern Maroon Creole",
     "code": "djk"
   },
   {
@@ -6831,11 +6906,11 @@ val iso639_3 = """
     "code": "dms"
   },
   {
-    "name": "Dubu",
+    "name": "Tebi",
     "code": "dmu"
   },
   {
-    "name": "Tebi",
+    "name": "Dubu",
     "code": "dmu"
   },
   {
@@ -6851,11 +6926,11 @@ val iso639_3 = """
     "code": "dmx"
   },
   {
-    "name": "Demta",
+    "name": "Sowari",
     "code": "dmy"
   },
   {
-    "name": "Sowari",
+    "name": "Demta",
     "code": "dmy"
   },
   {
@@ -6891,11 +6966,11 @@ val iso639_3 = """
     "code": "dnn"
   },
   {
-    "name": "Ndrulo",
+    "name": "Northern Lendu",
     "code": "dno"
   },
   {
-    "name": "Northern Lendu",
+    "name": "Ndrulo",
     "code": "dno"
   },
   {
@@ -7083,6 +7158,10 @@ val iso639_3 = """
     "code": "dsi"
   },
   {
+    "name": "Dokshi",
+    "code": "dsk"
+  },
+  {
     "name": "Danish Sign Language",
     "code": "dsl"
   },
@@ -7097,6 +7176,10 @@ val iso639_3 = """
   {
     "name": "Tadaksahak",
     "code": "dsq"
+  },
+  {
+    "name": "Mardin Sign Language",
+    "code": "dsz"
   },
   {
     "name": "Daur",
@@ -7319,6 +7402,10 @@ val iso639_3 = """
     "code": "dyi"
   },
   {
+    "name": "Bhutanese Sign Language",
+    "code": "dyl"
+  },
+  {
     "name": "Yanda Dom Dogon",
     "code": "dym"
   },
@@ -7335,20 +7422,28 @@ val iso639_3 = """
     "code": "dyo"
   },
   {
-    "name": "Dyula",
-    "code": "dyu"
+    "name": "Dyarim",
+    "code": "dyr"
   },
   {
-    "name": "Djabugay",
-    "code": "dyy"
+    "name": "Dyula",
+    "code": "dyu"
   },
   {
     "name": "Dyaabugay",
     "code": "dyy"
   },
   {
+    "name": "Djabugay",
+    "code": "dyy"
+  },
+  {
     "name": "Tunzu",
     "code": "dza"
+  },
+  {
+    "name": "Daza",
+    "code": "dzd"
   },
   {
     "name": "Djiwarli",
@@ -7395,11 +7490,11 @@ val iso639_3 = """
     "code": "ebr"
   },
   {
-    "name": "Embu",
+    "name": "Kiembu",
     "code": "ebu"
   },
   {
-    "name": "Kiembu",
+    "name": "Embu",
     "code": "ebu"
   },
   {
@@ -7437,6 +7532,10 @@ val iso639_3 = """
   {
     "name": "Emilian",
     "code": "egl"
+  },
+  {
+    "name": "Benamanga",
+    "code": "egm"
   },
   {
     "name": "Eggon",
@@ -7683,6 +7782,10 @@ val iso639_3 = """
     "code": "env"
   },
   {
+    "name": "Enwan (Edo State)",
+    "code": "env"
+  },
+  {
     "name": "Enwan (Akwa Ibom State)",
     "code": "enw"
   },
@@ -7841,6 +7944,10 @@ val iso639_3 = """
   {
     "name": "Semimi",
     "code": "etz"
+  },
+  {
+    "name": "Eudeve",
+    "code": "eud"
   },
   {
     "name": "Basque",
@@ -8011,11 +8118,11 @@ val iso639_3 = """
     "code": "fij"
   },
   {
-    "name": "Filipino",
+    "name": "Pilipino",
     "code": "fil"
   },
   {
-    "name": "Pilipino",
+    "name": "Filipino",
     "code": "fil"
   },
   {
@@ -8037,6 +8144,10 @@ val iso639_3 = """
   {
     "name": "Fiwaga",
     "code": "fiw"
+  },
+  {
+    "name": "Fiji Sign Language",
+    "code": "fjs"
   },
   {
     "name": "Kirya-Konzəl",
@@ -8071,11 +8182,11 @@ val iso639_3 = """
     "code": "flr"
   },
   {
-    "name": "Flaaitaal",
+    "name": "Tsotsitaal",
     "code": "fly"
   },
   {
-    "name": "Tsotsitaal",
+    "name": "Flaaitaal",
     "code": "fly"
   },
   {
@@ -8155,11 +8266,11 @@ val iso639_3 = """
     "code": "fro"
   },
   {
-    "name": "Arpitan",
+    "name": "Francoprovençal",
     "code": "frp"
   },
   {
-    "name": "Francoprovençal",
+    "name": "Arpitan",
     "code": "frp"
   },
   {
@@ -8195,11 +8306,11 @@ val iso639_3 = """
     "code": "fss"
   },
   {
-    "name": "Finland-Swedish Sign Language",
+    "name": "suomenruotsalainen viittomakieli",
     "code": "fss"
   },
   {
-    "name": "suomenruotsalainen viittomakieli",
+    "name": "Finland-Swedish Sign Language",
     "code": "fss"
   },
   {
@@ -8539,11 +8650,11 @@ val iso639_3 = """
     "code": "gdg"
   },
   {
-    "name": "Gadjerawang",
+    "name": "Gajirrabeng",
     "code": "gdh"
   },
   {
-    "name": "Gajirrabeng",
+    "name": "Gadjerawang",
     "code": "gdh"
   },
   {
@@ -8715,11 +8826,11 @@ val iso639_3 = """
     "code": "ggt"
   },
   {
-    "name": "Gagu",
+    "name": "Gban",
     "code": "ggu"
   },
   {
-    "name": "Gban",
+    "name": "Gagu",
     "code": "ggu"
   },
   {
@@ -8767,11 +8878,11 @@ val iso639_3 = """
     "code": "ghs"
   },
   {
-    "name": "Kuke",
+    "name": "Kutang Ghale",
     "code": "ght"
   },
   {
-    "name": "Kutang Ghale",
+    "name": "Kuke",
     "code": "ght"
   },
   {
@@ -8791,11 +8902,11 @@ val iso639_3 = """
     "code": "gid"
   },
   {
-    "name": "Gaɓogbo",
+    "name": "Guébie",
     "code": "gie"
   },
   {
-    "name": "Guébie",
+    "name": "Gaɓogbo",
     "code": "gie"
   },
   {
@@ -8939,11 +9050,11 @@ val iso639_3 = """
     "code": "glg"
   },
   {
-    "name": "Northwest Pashai",
+    "name": "Northwest Pashayi",
     "code": "glh"
   },
   {
-    "name": "Northwest Pashayi",
+    "name": "Northwest Pashai",
     "code": "glh"
   },
   {
@@ -9015,11 +9126,11 @@ val iso639_3 = """
     "code": "gmn"
   },
   {
-    "name": "Mirning",
+    "name": "Mirniny",
     "code": "gmr"
   },
   {
-    "name": "Mirniny",
+    "name": "Mirning",
     "code": "gmr"
   },
   {
@@ -9205,6 +9316,10 @@ val iso639_3 = """
   {
     "name": "Gavar",
     "code": "gou"
+  },
+  {
+    "name": "Goo",
+    "code": "gov"
   },
   {
     "name": "Gorowa",
@@ -9555,11 +9670,11 @@ val iso639_3 = """
     "code": "gwb"
   },
   {
-    "name": "Gawri",
+    "name": "Kalami",
     "code": "gwc"
   },
   {
-    "name": "Kalami",
+    "name": "Gawri",
     "code": "gwc"
   },
   {
@@ -9671,11 +9786,11 @@ val iso639_3 = """
     "code": "gyy"
   },
   {
-    "name": "Geji",
+    "name": "Gyaazi",
     "code": "gyz"
   },
   {
-    "name": "Gyaazi",
+    "name": "Geji",
     "code": "gyz"
   },
   {
@@ -9692,6 +9807,10 @@ val iso639_3 = """
   },
   {
     "name": "Han",
+    "code": "haa"
+  },
+  {
+    "name": "Hän",
     "code": "haa"
   },
   {
@@ -9767,11 +9886,11 @@ val iso639_3 = """
     "code": "has"
   },
   {
-    "name": "Haitian",
+    "name": "Haitian Creole",
     "code": "hat"
   },
   {
-    "name": "Haitian Creole",
+    "name": "Haitian",
     "code": "hat"
   },
   {
@@ -9971,11 +10090,11 @@ val iso639_3 = """
     "code": "hke"
   },
   {
-    "name": "Khah",
+    "name": "Poguli",
     "code": "hkh"
   },
   {
-    "name": "Poguli",
+    "name": "Khah",
     "code": "hkh"
   },
   {
@@ -10019,11 +10138,11 @@ val iso639_3 = """
     "code": "hlu"
   },
   {
-    "name": "Southern Mashan Hmong",
+    "name": "Southern Mashan Miao",
     "code": "hma"
   },
   {
-    "name": "Southern Mashan Miao",
+    "name": "Southern Mashan Hmong",
     "code": "hma"
   },
   {
@@ -10031,11 +10150,11 @@ val iso639_3 = """
     "code": "hmb"
   },
   {
-    "name": "Central Huishui Hmong",
+    "name": "Central Huishui Miao",
     "code": "hmc"
   },
   {
-    "name": "Central Huishui Miao",
+    "name": "Central Huishui Hmong",
     "code": "hmc"
   },
   {
@@ -10051,11 +10170,11 @@ val iso639_3 = """
     "code": "hmd"
   },
   {
-    "name": "Eastern Huishui Hmong",
+    "name": "Eastern Huishui Miao",
     "code": "hme"
   },
   {
-    "name": "Eastern Huishui Miao",
+    "name": "Eastern Huishui Hmong",
     "code": "hme"
   },
   {
@@ -10067,27 +10186,27 @@ val iso639_3 = """
     "code": "hmg"
   },
   {
-    "name": "Southwestern Huishui Hmong",
-    "code": "hmh"
-  },
-  {
     "name": "Southwestern Huishui Miao",
     "code": "hmh"
   },
   {
-    "name": "Northern Huishui Hmong",
-    "code": "hmi"
+    "name": "Southwestern Huishui Hmong",
+    "code": "hmh"
   },
   {
     "name": "Northern Huishui Miao",
     "code": "hmi"
   },
   {
-    "name": "Ge",
-    "code": "hmj"
+    "name": "Northern Huishui Hmong",
+    "code": "hmi"
   },
   {
     "name": "Gejia",
+    "code": "hmj"
+  },
+  {
+    "name": "Ge",
     "code": "hmj"
   },
   {
@@ -10095,27 +10214,27 @@ val iso639_3 = """
     "code": "hmk"
   },
   {
-    "name": "Luopohe Hmong",
-    "code": "hml"
-  },
-  {
     "name": "Luopohe Miao",
     "code": "hml"
   },
   {
-    "name": "Central Mashan Hmong",
-    "code": "hmm"
+    "name": "Luopohe Hmong",
+    "code": "hml"
   },
   {
     "name": "Central Mashan Miao",
     "code": "hmm"
   },
   {
-    "name": "Hmong",
-    "code": "hmn"
+    "name": "Central Mashan Hmong",
+    "code": "hmm"
   },
   {
     "name": "Mong",
+    "code": "hmn"
+  },
+  {
+    "name": "Hmong",
     "code": "hmn"
   },
   {
@@ -10123,11 +10242,11 @@ val iso639_3 = """
     "code": "hmo"
   },
   {
-    "name": "Northern Mashan Hmong",
+    "name": "Northern Mashan Miao",
     "code": "hmp"
   },
   {
-    "name": "Northern Mashan Miao",
+    "name": "Northern Mashan Hmong",
     "code": "hmp"
   },
   {
@@ -10155,27 +10274,27 @@ val iso639_3 = """
     "code": "hmv"
   },
   {
-    "name": "Western Mashan Hmong",
-    "code": "hmw"
-  },
-  {
     "name": "Western Mashan Miao",
     "code": "hmw"
   },
   {
-    "name": "Southern Guiyang Hmong",
-    "code": "hmy"
+    "name": "Western Mashan Hmong",
+    "code": "hmw"
   },
   {
     "name": "Southern Guiyang Miao",
     "code": "hmy"
   },
   {
-    "name": "Hmong Shua",
-    "code": "hmz"
+    "name": "Southern Guiyang Hmong",
+    "code": "hmy"
   },
   {
     "name": "Sinicized Miao",
+    "code": "hmz"
+  },
+  {
+    "name": "Hmong Shua",
     "code": "hmz"
   },
   {
@@ -10203,16 +10322,20 @@ val iso639_3 = """
     "code": "hni"
   },
   {
-    "name": "Hmong Njua",
-    "code": "hnj"
-  },
-  {
     "name": "Mong Leng",
     "code": "hnj"
   },
   {
     "name": "Mong Njua",
     "code": "hnj"
+  },
+  {
+    "name": "Hmong Njua",
+    "code": "hnj"
+  },
+  {
+    "name": "Hainanese",
+    "code": "hnm"
   },
   {
     "name": "Hanunoo",
@@ -10259,11 +10382,11 @@ val iso639_3 = """
     "code": "hoi"
   },
   {
-    "name": "Hadothi",
+    "name": "Haroti",
     "code": "hoj"
   },
   {
-    "name": "Haroti",
+    "name": "Hadothi",
     "code": "hoj"
   },
   {
@@ -10291,11 +10414,11 @@ val iso639_3 = """
     "code": "hos"
   },
   {
-    "name": "Hote",
+    "name": "Malê",
     "code": "hot"
   },
   {
-    "name": "Malê",
+    "name": "Hote",
     "code": "hot"
   },
   {
@@ -10455,11 +10578,11 @@ val iso639_3 = """
     "code": "hui"
   },
   {
-    "name": "Northern Guiyang Hmong",
+    "name": "Northern Guiyang Miao",
     "code": "huj"
   },
   {
-    "name": "Northern Guiyang Miao",
+    "name": "Northern Guiyang Hmong",
     "code": "huj"
   },
   {
@@ -10551,11 +10674,11 @@ val iso639_3 = """
     "code": "hwa"
   },
   {
-    "name": "Hawai'i Creole English",
+    "name": "Hawai'i Pidgin",
     "code": "hwc"
   },
   {
-    "name": "Hawai'i Pidgin",
+    "name": "Hawai'i Creole English",
     "code": "hwc"
   },
   {
@@ -10655,11 +10778,11 @@ val iso639_3 = """
     "code": "icr"
   },
   {
-    "name": "Idakho-Isukha-Tiriki",
+    "name": "Luidakho-Luisukha-Lutirichi",
     "code": "ida"
   },
   {
-    "name": "Luidakho-Luisukha-Lutirichi",
+    "name": "Idakho-Isukha-Tiriki",
     "code": "ida"
   },
   {
@@ -10831,6 +10954,10 @@ val iso639_3 = """
     "code": "ike"
   },
   {
+    "name": "Ikhin-Arokho",
+    "code": "ikh"
+  },
+  {
     "name": "Iko",
     "code": "iki"
   },
@@ -10859,15 +10986,19 @@ val iso639_3 = """
     "code": "iks"
   },
   {
-    "name": "Inuinnaqtun",
-    "code": "ikt"
-  },
-  {
     "name": "Western Canadian Inuktitut",
     "code": "ikt"
   },
   {
+    "name": "Inuinnaqtun",
+    "code": "ikt"
+  },
+  {
     "name": "Inuktitut",
+    "code": "iku"
+  },
+  {
+    "name": "Canadian Inuktut",
     "code": "iku"
   },
   {
@@ -10895,11 +11026,11 @@ val iso639_3 = """
     "code": "ilb"
   },
   {
-    "name": "Interlingue",
+    "name": "Occidental",
     "code": "ile"
   },
   {
-    "name": "Occidental",
+    "name": "Interlingue",
     "code": "ile"
   },
   {
@@ -10967,11 +11098,19 @@ val iso639_3 = """
     "code": "ims"
   },
   {
+    "name": "Imotong",
+    "code": "imt"
+  },
+  {
     "name": "Milyan",
     "code": "imy"
   },
   {
     "name": "Interlingua (International Auxiliary Language Association)",
+    "code": "ina"
+  },
+  {
+    "name": "Interlingua (IALA)",
     "code": "ina"
   },
   {
@@ -11159,6 +11298,14 @@ val iso639_3 = """
     "code": "isu"
   },
   {
+    "name": "Isu",
+    "code": "isu"
+  },
+  {
+    "name": "Interslavic",
+    "code": "isv"
+  },
+  {
     "name": "Italian",
     "code": "ita"
   },
@@ -11277,6 +11424,10 @@ val iso639_3 = """
   {
     "name": "Ingrian",
     "code": "izh"
+  },
+  {
+    "name": "Kizamani",
+    "code": "izm"
   },
   {
     "name": "Izere",
@@ -11559,11 +11710,11 @@ val iso639_3 = """
     "code": "jio"
   },
   {
-    "name": "Guanyinqiao",
+    "name": "Lavrung",
     "code": "jiq"
   },
   {
-    "name": "Lavrung",
+    "name": "Guanyinqiao",
     "code": "jiq"
   },
   {
@@ -11907,11 +12058,11 @@ val iso639_3 = """
     "code": "kaj"
   },
   {
-    "name": "Kalanguya",
+    "name": "Kayapa Kallahan",
     "code": "kak"
   },
   {
-    "name": "Kayapa Kallahan",
+    "name": "Kalanguya",
     "code": "kak"
   },
   {
@@ -12111,6 +12262,10 @@ val iso639_3 = """
     "code": "kci"
   },
   {
+    "name": "Ngyian",
+    "code": "kci"
+  },
+  {
     "name": "Kobiana",
     "code": "kcj"
   },
@@ -12267,11 +12422,11 @@ val iso639_3 = """
     "code": "kdx"
   },
   {
-    "name": "Keder",
+    "name": "Keijar",
     "code": "kdy"
   },
   {
-    "name": "Keijar",
+    "name": "Keder",
     "code": "kdy"
   },
   {
@@ -12451,11 +12606,11 @@ val iso639_3 = """
     "code": "kfq"
   },
   {
-    "name": "Kachhi",
+    "name": "Kutchi",
     "code": "kfr"
   },
   {
-    "name": "Kutchi",
+    "name": "Kachhi",
     "code": "kfr"
   },
   {
@@ -12635,11 +12790,11 @@ val iso639_3 = """
     "code": "khn"
   },
   {
-    "name": "Khotanese",
+    "name": "Sakan",
     "code": "kho"
   },
   {
-    "name": "Sakan",
+    "name": "Khotanese",
     "code": "kho"
   },
   {
@@ -12715,11 +12870,11 @@ val iso639_3 = """
     "code": "kif"
   },
   {
-    "name": "Kimaama",
+    "name": "Kimaghima",
     "code": "kig"
   },
   {
-    "name": "Kimaghima",
+    "name": "Kimaama",
     "code": "kig"
   },
   {
@@ -12763,19 +12918,19 @@ val iso639_3 = """
     "code": "kip"
   },
   {
-    "name": "Kosadle",
-    "code": "kiq"
-  },
-  {
     "name": "Kosare",
     "code": "kiq"
   },
   {
-    "name": "Kirghiz",
-    "code": "kir"
+    "name": "Kosadle",
+    "code": "kiq"
   },
   {
     "name": "Kyrgyz",
+    "code": "kir"
+  },
+  {
+    "name": "Kirghiz",
     "code": "kir"
   },
   {
@@ -12868,6 +13023,10 @@ val iso639_3 = """
   },
   {
     "name": "Harijan Kinnauri",
+    "code": "kjo"
+  },
+  {
+    "name": "Kinnauri Pahari",
     "code": "kjo"
   },
   {
@@ -12971,11 +13130,11 @@ val iso639_3 = """
     "code": "kko"
   },
   {
-    "name": "Gugubera",
+    "name": "Koko-Bera",
     "code": "kkp"
   },
   {
-    "name": "Koko-Bera",
+    "name": "Gugubera",
     "code": "kkp"
   },
   {
@@ -13323,11 +13482,11 @@ val iso639_3 = """
     "code": "knw"
   },
   {
-    "name": "Kendayan",
+    "name": "Salako",
     "code": "knx"
   },
   {
-    "name": "Salako",
+    "name": "Kendayan",
     "code": "knx"
   },
   {
@@ -13359,11 +13518,11 @@ val iso639_3 = """
     "code": "kof"
   },
   {
-    "name": "Cogui",
+    "name": "Kogi",
     "code": "kog"
   },
   {
-    "name": "Kogi",
+    "name": "Cogui",
     "code": "kog"
   },
   {
@@ -13432,6 +13591,10 @@ val iso639_3 = """
   },
   {
     "name": "Korak",
+    "code": "koz"
+  },
+  {
+    "name": "Amako",
     "code": "koz"
   },
   {
@@ -13691,6 +13854,10 @@ val iso639_3 = """
     "code": "krp"
   },
   {
+    "name": "Durop",
+    "code": "krp"
+  },
+  {
     "name": "Krung",
     "code": "krr"
   },
@@ -13847,11 +14014,11 @@ val iso639_3 = """
     "code": "ktc"
   },
   {
-    "name": "Kokata",
+    "name": "Kukatha",
     "code": "ktd"
   },
   {
-    "name": "Kukatha",
+    "name": "Kokata",
     "code": "ktd"
   },
   {
@@ -13935,19 +14102,19 @@ val iso639_3 = """
     "code": "kty"
   },
   {
-    "name": "Juǀʼhoan",
-    "code": "ktz"
-  },
-  {
     "name": "Juǀʼhoansi",
     "code": "ktz"
   },
   {
-    "name": "Kuanyama",
-    "code": "kua"
+    "name": "Juǀʼhoan",
+    "code": "ktz"
   },
   {
     "name": "Kwanyama",
+    "code": "kua"
+  },
+  {
+    "name": "Kuanyama",
     "code": "kua"
   },
   {
@@ -14028,6 +14195,10 @@ val iso639_3 = """
   },
   {
     "name": "Kutenai",
+    "code": "kut"
+  },
+  {
+    "name": "Ktunaxa",
     "code": "kut"
   },
   {
@@ -14159,11 +14330,11 @@ val iso639_3 = """
     "code": "kvy"
   },
   {
-    "name": "Tsakwambo",
+    "name": "Tsaukambo",
     "code": "kvz"
   },
   {
-    "name": "Tsaukambo",
+    "name": "Tsakwambo",
     "code": "kvz"
   },
   {
@@ -14208,6 +14379,10 @@ val iso639_3 = """
   },
   {
     "name": "Kwakiutl",
+    "code": "kwk"
+  },
+  {
+    "name": "Kwak'wala",
     "code": "kwk"
   },
   {
@@ -14587,6 +14762,10 @@ val iso639_3 = """
     "code": "lag"
   },
   {
+    "name": "Rangi",
+    "code": "lag"
+  },
+  {
     "name": "Lahnda",
     "code": "lah"
   },
@@ -14743,11 +14922,11 @@ val iso639_3 = """
     "code": "lbx"
   },
   {
-    "name": "Lamalama",
+    "name": "Lamu-Lamu",
     "code": "lby"
   },
   {
-    "name": "Lamu-Lamu",
+    "name": "Lamalama",
     "code": "lby"
   },
   {
@@ -14763,11 +14942,11 @@ val iso639_3 = """
     "code": "lcd"
   },
   {
-    "name": "Loncong",
+    "name": "Sekak",
     "code": "lce"
   },
   {
-    "name": "Sekak",
+    "name": "Loncong",
     "code": "lce"
   },
   {
@@ -14963,6 +15142,10 @@ val iso639_3 = """
     "code": "lfa"
   },
   {
+    "name": "Buu (Cameroon)",
+    "code": "lfb"
+  },
+  {
     "name": "Lingua Franca Nova",
     "code": "lfn"
   },
@@ -14987,11 +15170,11 @@ val iso639_3 = """
     "code": "lgi"
   },
   {
-    "name": "Lingarak",
+    "name": "Neverver",
     "code": "lgk"
   },
   {
-    "name": "Neverver",
+    "name": "Lingarak",
     "code": "lgk"
   },
   {
@@ -15011,12 +15194,20 @@ val iso639_3 = """
     "code": "lgn"
   },
   {
+    "name": "Lango (South Sudan)",
+    "code": "lgo"
+  },
+  {
     "name": "Logba",
     "code": "lgq"
   },
   {
     "name": "Lengo",
     "code": "lgr"
+  },
+  {
+    "name": "Guinea-Bissau Sign Language",
+    "code": "lgs"
   },
   {
     "name": "Pahi",
@@ -15115,15 +15306,15 @@ val iso639_3 = """
     "code": "lil"
   },
   {
-    "name": "Limburgan",
-    "code": "lim"
-  },
-  {
     "name": "Limburger",
     "code": "lim"
   },
   {
     "name": "Limburgish",
+    "code": "lim"
+  },
+  {
+    "name": "Limburgan",
     "code": "lim"
   },
   {
@@ -15211,11 +15402,11 @@ val iso639_3 = """
     "code": "lka"
   },
   {
-    "name": "Kabras",
+    "name": "Lukabaras",
     "code": "lkb"
   },
   {
-    "name": "Lukabaras",
+    "name": "Kabras",
     "code": "lkb"
   },
   {
@@ -15251,19 +15442,19 @@ val iso639_3 = """
     "code": "lkm"
   },
   {
-    "name": "Lakon",
-    "code": "lkn"
-  },
-  {
     "name": "Vure",
     "code": "lkn"
   },
   {
-    "name": "Khayo",
-    "code": "lko"
+    "name": "Lakon",
+    "code": "lkn"
   },
   {
     "name": "Olukhayo",
+    "code": "lko"
+  },
+  {
+    "name": "Khayo",
     "code": "lko"
   },
   {
@@ -15271,11 +15462,11 @@ val iso639_3 = """
     "code": "lkr"
   },
   {
-    "name": "Kisa",
+    "name": "Olushisa",
     "code": "lks"
   },
   {
-    "name": "Olushisa",
+    "name": "Kisa",
     "code": "lks"
   },
   {
@@ -15495,6 +15686,10 @@ val iso639_3 = """
     "code": "lnm"
   },
   {
+    "name": "Pondi",
+    "code": "lnm"
+  },
+  {
     "name": "Lorediakarkar",
     "code": "lnn"
   },
@@ -15544,6 +15739,10 @@ val iso639_3 = """
   },
   {
     "name": "Narim",
+    "code": "loh"
+  },
+  {
+    "name": "Laarim",
     "code": "loh"
   },
   {
@@ -15639,6 +15838,10 @@ val iso639_3 = """
     "code": "lpx"
   },
   {
+    "name": "Logir",
+    "code": "lqr"
+  },
+  {
     "name": "Rara Bakati'",
     "code": "lra"
   },
@@ -15655,11 +15858,11 @@ val iso639_3 = """
     "code": "lrg"
   },
   {
-    "name": "Marachi",
+    "name": "Olumarachi",
     "code": "lri"
   },
   {
-    "name": "Olumarachi",
+    "name": "Marachi",
     "code": "lri"
   },
   {
@@ -15671,11 +15874,11 @@ val iso639_3 = """
     "code": "lrl"
   },
   {
-    "name": "Marama",
+    "name": "Olumarama",
     "code": "lrm"
   },
   {
-    "name": "Olumarama",
+    "name": "Marama",
     "code": "lrm"
   },
   {
@@ -15707,12 +15910,16 @@ val iso639_3 = """
     "code": "lsa"
   },
   {
+    "name": "Langue des Signes Burundaise",
+    "code": "lsb"
+  },
+  {
     "name": "Burundian Sign Language",
     "code": "lsb"
   },
   {
-    "name": "Langue des Signes Burundaise",
-    "code": "lsb"
+    "name": "Albarradas Sign Language",
+    "code": "lsc"
   },
   {
     "name": "Lishana Deni",
@@ -15773,6 +15980,10 @@ val iso639_3 = """
   {
     "name": "Sivia Sign Language",
     "code": "lsv"
+  },
+  {
+    "name": "Seychelles Sign Language",
+    "code": "lsw"
   },
   {
     "name": "Mauritian Sign Language",
@@ -15855,7 +16066,15 @@ val iso639_3 = """
     "code": "lug"
   },
   {
+    "name": "Leizhou Chinese",
+    "code": "luh"
+  },
+  {
     "name": "Luiseno",
+    "code": "lui"
+  },
+  {
+    "name": "Luiseño",
     "code": "lui"
   },
   {
@@ -15919,11 +16138,11 @@ val iso639_3 = """
     "code": "luw"
   },
   {
-    "name": "Luyia",
+    "name": "Oluluyia",
     "code": "luy"
   },
   {
-    "name": "Oluluyia",
+    "name": "Luyia",
     "code": "luy"
   },
   {
@@ -15941,6 +16160,10 @@ val iso639_3 = """
   {
     "name": "Lavukaleve",
     "code": "lvk"
+  },
+  {
+    "name": "Lwel",
+    "code": "lvl"
   },
   {
     "name": "Standard Latvian",
@@ -16339,6 +16562,10 @@ val iso639_3 = """
     "code": "mdc"
   },
   {
+    "name": "Soq",
+    "code": "mdc"
+  },
+  {
     "name": "Mbum",
     "code": "mdd"
   },
@@ -16420,6 +16647,10 @@ val iso639_3 = """
   },
   {
     "name": "Male (Ethiopia)",
+    "code": "mdy"
+  },
+  {
+    "name": "Male",
     "code": "mdy"
   },
   {
@@ -16691,6 +16922,10 @@ val iso639_3 = """
     "code": "mgp"
   },
   {
+    "name": "Magar",
+    "code": "mgp"
+  },
+  {
     "name": "Malila",
     "code": "mgq"
   },
@@ -16704,6 +16939,10 @@ val iso639_3 = """
   },
   {
     "name": "Mongol",
+    "code": "mgt"
+  },
+  {
+    "name": "Mwakai",
     "code": "mgt"
   },
   {
@@ -16743,11 +16982,11 @@ val iso639_3 = """
     "code": "mhd"
   },
   {
-    "name": "Besisi",
+    "name": "Mah Meri",
     "code": "mhe"
   },
   {
-    "name": "Mah Meri",
+    "name": "Besisi",
     "code": "mhe"
   },
   {
@@ -16780,6 +17019,10 @@ val iso639_3 = """
   },
   {
     "name": "Mócheno",
+    "code": "mhn"
+  },
+  {
+    "name": "Mòcheno",
     "code": "mhn"
   },
   {
@@ -16875,11 +17118,11 @@ val iso639_3 = """
     "code": "mii"
   },
   {
-    "name": "Abar",
+    "name": "Mungbam",
     "code": "mij"
   },
   {
-    "name": "Mungbam",
+    "name": "Abar",
     "code": "mij"
   },
   {
@@ -17175,11 +17418,11 @@ val iso639_3 = """
     "code": "mlj"
   },
   {
-    "name": "Ilwana",
+    "name": "Kiwilwana",
     "code": "mlk"
   },
   {
-    "name": "Kiwilwana",
+    "name": "Ilwana",
     "code": "mlk"
   },
   {
@@ -17223,11 +17466,11 @@ val iso639_3 = """
     "code": "mlu"
   },
   {
-    "name": "Motlav",
+    "name": "Mwotlap",
     "code": "mlv"
   },
   {
-    "name": "Mwotlap",
+    "name": "Motlav",
     "code": "mlv"
   },
   {
@@ -17235,11 +17478,11 @@ val iso639_3 = """
     "code": "mlw"
   },
   {
-    "name": "Malfaxal",
+    "name": "Naha'ai",
     "code": "mlx"
   },
   {
-    "name": "Naha'ai",
+    "name": "Malfaxal",
     "code": "mlx"
   },
   {
@@ -17280,6 +17523,10 @@ val iso639_3 = """
   },
   {
     "name": "Musar",
+    "code": "mmi"
+  },
+  {
+    "name": "Hember Avu",
     "code": "mmi"
   },
   {
@@ -17455,11 +17702,11 @@ val iso639_3 = """
     "code": "mod"
   },
   {
-    "name": "Innu",
+    "name": "Montagnais",
     "code": "moe"
   },
   {
-    "name": "Montagnais",
+    "name": "Innu",
     "code": "moe"
   },
   {
@@ -17547,11 +17794,11 @@ val iso639_3 = """
     "code": "mpa"
   },
   {
-    "name": "Malak Malak",
+    "name": "Mullukmulluk",
     "code": "mpb"
   },
   {
-    "name": "Mullukmulluk",
+    "name": "Malak Malak",
     "code": "mpb"
   },
   {
@@ -17579,11 +17826,11 @@ val iso639_3 = """
     "code": "mpi"
   },
   {
-    "name": "Martu Wangka",
+    "name": "Wangkajunga",
     "code": "mpj"
   },
   {
-    "name": "Wangkajunga",
+    "name": "Martu Wangka",
     "code": "mpj"
   },
   {
@@ -17783,6 +18030,10 @@ val iso639_3 = """
     "code": "mrh"
   },
   {
+    "name": "Mara",
+    "code": "mrh"
+  },
+  {
     "name": "Maori",
     "code": "mri"
   },
@@ -17799,11 +18050,11 @@ val iso639_3 = """
     "code": "mrl"
   },
   {
-    "name": "Merlav",
+    "name": "Mwerlap",
     "code": "mrm"
   },
   {
-    "name": "Mwerlap",
+    "name": "Merlav",
     "code": "mrm"
   },
   {
@@ -17907,11 +18158,11 @@ val iso639_3 = """
     "code": "msk"
   },
   {
-    "name": "Molof",
+    "name": "Poule",
     "code": "msl"
   },
   {
-    "name": "Poule",
+    "name": "Molof",
     "code": "msl"
   },
   {
@@ -18279,11 +18530,11 @@ val iso639_3 = """
     "code": "mwh"
   },
   {
-    "name": "Labo",
+    "name": "Ninde",
     "code": "mwi"
   },
   {
-    "name": "Ninde",
+    "name": "Labo",
     "code": "mwi"
   },
   {
@@ -18439,11 +18690,11 @@ val iso639_3 = """
     "code": "mxw"
   },
   {
-    "name": "Mahou",
+    "name": "Mawukakan",
     "code": "mxx"
   },
   {
-    "name": "Mawukakan",
+    "name": "Mahou",
     "code": "mxx"
   },
   {
@@ -18691,11 +18942,11 @@ val iso639_3 = """
     "code": "nap"
   },
   {
-    "name": "Khoekhoe",
+    "name": "Nama (Namibia)",
     "code": "naq"
   },
   {
-    "name": "Nama (Namibia)",
+    "name": "Khoekhoe",
     "code": "naq"
   },
   {
@@ -18707,11 +18958,11 @@ val iso639_3 = """
     "code": "nas"
   },
   {
-    "name": "Ca̱hungwa̱rya̱",
+    "name": "Hungworo",
     "code": "nat"
   },
   {
-    "name": "Hungworo",
+    "name": "Ca̱hungwa̱rya̱",
     "code": "nat"
   },
   {
@@ -18995,11 +19246,11 @@ val iso639_3 = """
     "code": "ndr"
   },
   {
-    "name": "Low German",
+    "name": "Low Saxon",
     "code": "nds"
   },
   {
-    "name": "Low Saxon",
+    "name": "Low German",
     "code": "nds"
   },
   {
@@ -19115,11 +19366,11 @@ val iso639_3 = """
     "code": "nev"
   },
   {
-    "name": "Nepal Bhasa",
+    "name": "Newari",
     "code": "new"
   },
   {
-    "name": "Newari",
+    "name": "Nepal Bhasa",
     "code": "new"
   },
   {
@@ -19231,11 +19482,11 @@ val iso639_3 = """
     "code": "ngs"
   },
   {
-    "name": "Kriang",
+    "name": "Ngeq",
     "code": "ngt"
   },
   {
-    "name": "Ngeq",
+    "name": "Kriang",
     "code": "ngt"
   },
   {
@@ -19627,11 +19878,11 @@ val iso639_3 = """
     "code": "nlc"
   },
   {
-    "name": "Dutch",
+    "name": "Flemish",
     "code": "nld"
   },
   {
-    "name": "Flemish",
+    "name": "Dutch",
     "code": "nld"
   },
   {
@@ -19699,11 +19950,11 @@ val iso639_3 = """
     "code": "nma"
   },
   {
-    "name": "Big Nambas",
+    "name": "V'ënen Taut",
     "code": "nmb"
   },
   {
-    "name": "V'ënen Taut",
+    "name": "Big Nambas",
     "code": "nmb"
   },
   {
@@ -19787,11 +20038,11 @@ val iso639_3 = """
     "code": "nmv"
   },
   {
-    "name": "Nimoa",
+    "name": "Rifao",
     "code": "nmw"
   },
   {
-    "name": "Rifao",
+    "name": "Nimoa",
     "code": "nmw"
   },
   {
@@ -20215,11 +20466,11 @@ val iso639_3 = """
     "code": "nso"
   },
   {
-    "name": "Pedi",
+    "name": "Sepedi",
     "code": "nso"
   },
   {
-    "name": "Sepedi",
+    "name": "Pedi",
     "code": "nso"
   },
   {
@@ -20455,11 +20706,11 @@ val iso639_3 = """
     "code": "nwc"
   },
   {
-    "name": "Classical Newari",
+    "name": "Old Newari",
     "code": "nwc"
   },
   {
-    "name": "Old Newari",
+    "name": "Classical Newari",
     "code": "nwc"
   },
   {
@@ -20485,6 +20736,10 @@ val iso639_3 = """
   {
     "name": "Nawaru",
     "code": "nwr"
+  },
+  {
+    "name": "Ndwewe",
+    "code": "nww"
   },
   {
     "name": "Middle Newar",
@@ -20551,11 +20806,11 @@ val iso639_3 = """
     "code": "nya"
   },
   {
-    "name": "Chichewa",
+    "name": "Nyanja",
     "code": "nya"
   },
   {
-    "name": "Nyanja",
+    "name": "Chichewa",
     "code": "nya"
   },
   {
@@ -20567,11 +20822,11 @@ val iso639_3 = """
     "code": "nyc"
   },
   {
-    "name": "Nyore",
+    "name": "Olunyole",
     "code": "nyd"
   },
   {
-    "name": "Olunyole",
+    "name": "Nyore",
     "code": "nyd"
   },
   {
@@ -20579,11 +20834,11 @@ val iso639_3 = """
     "code": "nye"
   },
   {
-    "name": "Giryama",
+    "name": "Kigiryama",
     "code": "nyf"
   },
   {
-    "name": "Kigiryama",
+    "name": "Giryama",
     "code": "nyf"
   },
   {
@@ -20687,6 +20942,10 @@ val iso639_3 = """
     "code": "nzm"
   },
   {
+    "name": "Dir-Nyamzak-Mbarimi",
+    "code": "nzr"
+  },
+  {
     "name": "New Zealand Sign Language",
     "code": "nzs"
   },
@@ -20709,6 +20968,10 @@ val iso639_3 = """
   {
     "name": "Oroch",
     "code": "oac"
+  },
+  {
+    "name": "Noakhali",
+    "code": "oak"
   },
   {
     "name": "Ancient Aramaic (up to 700 BCE)",
@@ -20843,6 +21106,10 @@ val iso639_3 = """
     "code": "oia"
   },
   {
+    "name": "Okolie",
+    "code": "oie"
+  },
+  {
     "name": "Inebu One",
     "code": "oin"
   },
@@ -20961,6 +21228,10 @@ val iso639_3 = """
   {
     "name": "Walungge",
     "code": "ola"
+  },
+  {
+    "name": "Oli-Bodiman",
+    "code": "olb"
   },
   {
     "name": "Mochi",
@@ -21239,6 +21510,10 @@ val iso639_3 = """
     "code": "ory"
   },
   {
+    "name": "Odia (individual language)",
+    "code": "ory"
+  },
+  {
     "name": "Ormu",
     "code": "orz"
   },
@@ -21249,6 +21524,10 @@ val iso639_3 = """
   {
     "name": "Oscan",
     "code": "osc"
+  },
+  {
+    "name": "Digor Ossetic",
+    "code": "osd"
   },
   {
     "name": "Osing",
@@ -21272,6 +21551,10 @@ val iso639_3 = """
   },
   {
     "name": "Ossetic",
+    "code": "oss"
+  },
+  {
+    "name": "Iron Ossetic",
     "code": "oss"
   },
   {
@@ -21379,11 +21662,11 @@ val iso639_3 = """
     "code": "oum"
   },
   {
-    "name": "Elfdalian",
+    "name": "Övdalian",
     "code": "ovd"
   },
   {
-    "name": "Övdalian",
+    "name": "Elfdalian",
     "code": "ovd"
   },
   {
@@ -21463,11 +21746,11 @@ val iso639_3 = """
     "code": "pam"
   },
   {
-    "name": "Panjabi",
+    "name": "Punjabi",
     "code": "pan"
   },
   {
-    "name": "Punjabi",
+    "name": "Panjabi",
     "code": "pan"
   },
   {
@@ -21483,11 +21766,11 @@ val iso639_3 = """
     "code": "paq"
   },
   {
-    "name": "Panamint",
+    "name": "Timbisha",
     "code": "par"
   },
   {
-    "name": "Timbisha",
+    "name": "Panamint",
     "code": "par"
   },
   {
@@ -21835,6 +22118,10 @@ val iso639_3 = """
     "code": "phh"
   },
   {
+    "name": "Pahari",
+    "code": "phj"
+  },
+  {
     "name": "Phake",
     "code": "phk"
   },
@@ -21959,11 +22246,11 @@ val iso639_3 = """
     "code": "piu"
   },
   {
-    "name": "Pileni",
+    "name": "Vaeakau-Taumako",
     "code": "piv"
   },
   {
-    "name": "Vaeakau-Taumako",
+    "name": "Pileni",
     "code": "piv"
   },
   {
@@ -22099,11 +22386,11 @@ val iso639_3 = """
     "code": "plr"
   },
   {
-    "name": "San Marcos Tlacoyalco Popoloca",
+    "name": "San Marcos Tlalcoyalco Popoloca",
     "code": "pls"
   },
   {
-    "name": "San Marcos Tlalcoyalco Popoloca",
+    "name": "San Marcos Tlacoyalco Popoloca",
     "code": "pls"
   },
   {
@@ -22235,11 +22522,11 @@ val iso639_3 = """
     "code": "pne"
   },
   {
-    "name": "Pangu",
+    "name": "Pongu",
     "code": "png"
   },
   {
-    "name": "Pongu",
+    "name": "Pangu",
     "code": "png"
   },
   {
@@ -22303,11 +22590,11 @@ val iso639_3 = """
     "code": "pnv"
   },
   {
-    "name": "Banyjima",
+    "name": "Panytyima",
     "code": "pnw"
   },
   {
-    "name": "Panytyima",
+    "name": "Banyjima",
     "code": "pnw"
   },
   {
@@ -22407,6 +22694,10 @@ val iso639_3 = """
     "code": "ppe"
   },
   {
+    "name": "Baiyamo",
+    "code": "ppe"
+  },
+  {
     "name": "Paipai",
     "code": "ppi"
   },
@@ -22415,11 +22706,19 @@ val iso639_3 = """
     "code": "ppk"
   },
   {
+    "name": "Uma (Indonesia)",
+    "code": "ppk"
+  },
+  {
     "name": "Nicarao",
     "code": "ppl"
   },
   {
     "name": "Pipil",
+    "code": "ppl"
+  },
+  {
+    "name": "Central American Nawat",
     "code": "ppl"
   },
   {
@@ -22563,6 +22862,10 @@ val iso639_3 = """
     "code": "psc"
   },
   {
+    "name": "Iranian Sign Language",
+    "code": "psc"
+  },
+  {
     "name": "Plains Indian Sign Language",
     "code": "psd"
   },
@@ -22575,19 +22878,19 @@ val iso639_3 = """
     "code": "psg"
   },
   {
-    "name": "Southwest Pashai",
-    "code": "psh"
-  },
-  {
     "name": "Southwest Pashayi",
     "code": "psh"
   },
   {
-    "name": "Southeast Pashai",
-    "code": "psi"
+    "name": "Southwest Pashai",
+    "code": "psh"
   },
   {
     "name": "Southeast Pashayi",
+    "code": "psi"
+  },
+  {
+    "name": "Southeast Pashai",
     "code": "psi"
   },
   {
@@ -22647,11 +22950,11 @@ val iso639_3 = """
     "code": "pth"
   },
   {
-    "name": "Pindiini",
+    "name": "Wangkatha",
     "code": "pti"
   },
   {
-    "name": "Wangkatha",
+    "name": "Pindiini",
     "code": "pti"
   },
   {
@@ -22851,7 +23154,19 @@ val iso639_3 = """
     "code": "pyy"
   },
   {
+    "name": "Pesse",
+    "code": "pze"
+  },
+  {
+    "name": "Pazeh",
+    "code": "pzh"
+  },
+  {
     "name": "Para Naga",
+    "code": "pzn"
+  },
+  {
+    "name": "Jejara Naga",
     "code": "pzn"
   },
   {
@@ -22863,11 +23178,11 @@ val iso639_3 = """
     "code": "qub"
   },
   {
-    "name": "K'iche'",
+    "name": "Quiché",
     "code": "quc"
   },
   {
-    "name": "Quiché",
+    "name": "K'iche'",
     "code": "quc"
   },
   {
@@ -23111,11 +23426,11 @@ val iso639_3 = """
     "code": "raf"
   },
   {
-    "name": "Logooli",
+    "name": "Lulogooli",
     "code": "rag"
   },
   {
-    "name": "Lulogooli",
+    "name": "Logooli",
     "code": "rag"
   },
   {
@@ -23315,6 +23630,10 @@ val iso639_3 = """
     "code": "ria"
   },
   {
+    "name": "Bribri Sign Language",
+    "code": "rib"
+  },
+  {
     "name": "Tarifit",
     "code": "rif"
   },
@@ -23487,6 +23806,10 @@ val iso639_3 = """
     "code": "rmz"
   },
   {
+    "name": "Brunca Sign Language",
+    "code": "rnb"
+  },
+  {
     "name": "Ruund",
     "code": "rnd"
   },
@@ -23528,6 +23851,10 @@ val iso639_3 = """
   },
   {
     "name": "Ronji",
+    "code": "roe"
+  },
+  {
+    "name": "Uma (Papua New Guinea)",
     "code": "roe"
   },
   {
@@ -23595,6 +23922,10 @@ val iso639_3 = """
     "code": "rri"
   },
   {
+    "name": "Moriori",
+    "code": "rrm"
+  },
+  {
     "name": "Waima",
     "code": "rro"
   },
@@ -23607,12 +23938,24 @@ val iso639_3 = """
     "code": "rsb"
   },
   {
+    "name": "Ruthenian",
+    "code": "rsk"
+  },
+  {
     "name": "Russian Sign Language",
     "code": "rsl"
   },
   {
     "name": "Miriwoong Sign Language",
     "code": "rsm"
+  },
+  {
+    "name": "Rwandan Sign Language",
+    "code": "rsn"
+  },
+  {
+    "name": "Rishiwa",
+    "code": "rsw"
   },
   {
     "name": "Rungtu Chin",
@@ -23875,11 +24218,11 @@ val iso639_3 = """
     "code": "sbe"
   },
   {
-    "name": "Chabu",
+    "name": "Shabo",
     "code": "sbf"
   },
   {
-    "name": "Shabo",
+    "name": "Chabu",
     "code": "sbf"
   },
   {
@@ -24039,6 +24382,10 @@ val iso639_3 = """
     "code": "scx"
   },
   {
+    "name": "Shaetlan",
+    "code": "scz"
+  },
+  {
     "name": "Toraja-Sa'dan",
     "code": "sda"
   },
@@ -24172,6 +24519,10 @@ val iso639_3 = """
   },
   {
     "name": "Suarmin",
+    "code": "seo"
+  },
+  {
+    "name": "Asaba",
     "code": "seo"
   },
   {
@@ -24471,11 +24822,11 @@ val iso639_3 = """
     "code": "sim"
   },
   {
-    "name": "Sinhala",
+    "name": "Sinhalese",
     "code": "sin"
   },
   {
-    "name": "Sinhalese",
+    "name": "Sinhala",
     "code": "sin"
   },
   {
@@ -24525,6 +24876,10 @@ val iso639_3 = """
   {
     "name": "Sajau Basap",
     "code": "sjb"
+  },
+  {
+    "name": "Shaojiang Chinese",
+    "code": "sjc"
   },
   {
     "name": "Kildin Sami",
@@ -24647,11 +25002,11 @@ val iso639_3 = """
     "code": "skq"
   },
   {
-    "name": "Saraiki",
+    "name": "Seraiki",
     "code": "skr"
   },
   {
-    "name": "Seraiki",
+    "name": "Saraiki",
     "code": "skr"
   },
   {
@@ -24955,11 +25310,11 @@ val iso639_3 = """
     "code": "sns"
   },
   {
-    "name": "Senggi",
+    "name": "Viid",
     "code": "snu"
   },
   {
-    "name": "Viid",
+    "name": "Senggi",
     "code": "snu"
   },
   {
@@ -25295,6 +25650,10 @@ val iso639_3 = """
     "code": "srs"
   },
   {
+    "name": "Tsuut'ina",
+    "code": "srs"
+  },
+  {
     "name": "Sauri",
     "code": "srt"
   },
@@ -25335,11 +25694,11 @@ val iso639_3 = """
     "code": "ssd"
   },
   {
-    "name": "Balangingi",
+    "name": "Bangingih Sama",
     "code": "sse"
   },
   {
-    "name": "Bangingih Sama",
+    "name": "Balangingi",
     "code": "sse"
   },
   {
@@ -25360,6 +25719,10 @@ val iso639_3 = """
   },
   {
     "name": "Sausi",
+    "code": "ssj"
+  },
+  {
+    "name": "Wia",
     "code": "ssj"
   },
   {
@@ -25887,6 +26250,10 @@ val iso639_3 = """
     "code": "szv"
   },
   {
+    "name": "Isubu",
+    "code": "szv"
+  },
+  {
     "name": "Sawai",
     "code": "szw"
   },
@@ -26019,11 +26386,11 @@ val iso639_3 = """
     "code": "tbg"
   },
   {
-    "name": "Dharawal",
+    "name": "Thurawal",
     "code": "tbh"
   },
   {
-    "name": "Thurawal",
+    "name": "Dharawal",
     "code": "tbh"
   },
   {
@@ -26119,11 +26486,11 @@ val iso639_3 = """
     "code": "tce"
   },
   {
-    "name": "Malinaltepec Me'phaa",
+    "name": "Malinaltepec Tlapanec",
     "code": "tcf"
   },
   {
-    "name": "Malinaltepec Tlapanec",
+    "name": "Malinaltepec Me'phaa",
     "code": "tcf"
   },
   {
@@ -26167,11 +26534,11 @@ val iso639_3 = """
     "code": "tcq"
   },
   {
-    "name": "Torres Strait Creole",
+    "name": "Yumplatok",
     "code": "tcs"
   },
   {
-    "name": "Yumplatok",
+    "name": "Torres Strait Creole",
     "code": "tcs"
   },
   {
@@ -26507,11 +26874,11 @@ val iso639_3 = """
     "code": "tha"
   },
   {
-    "name": "Kuuk Thaayorre",
+    "name": "Thayore",
     "code": "thd"
   },
   {
-    "name": "Thayore",
+    "name": "Kuuk Thaayorre",
     "code": "thd"
   },
   {
@@ -26827,11 +27194,11 @@ val iso639_3 = """
     "code": "tlg"
   },
   {
-    "name": "Klingon",
+    "name": "tlhIngan Hol",
     "code": "tlh"
   },
   {
-    "name": "tlhIngan Hol",
+    "name": "Klingon",
     "code": "tlh"
   },
   {
@@ -26879,11 +27246,11 @@ val iso639_3 = """
     "code": "tls"
   },
   {
-    "name": "Sou Nama",
+    "name": "Teluti",
     "code": "tlt"
   },
   {
-    "name": "Teluti",
+    "name": "Sou Nama",
     "code": "tlt"
   },
   {
@@ -27127,6 +27494,10 @@ val iso639_3 = """
     "code": "toj"
   },
   {
+    "name": "Toki Pona",
+    "code": "tok"
+  },
+  {
     "name": "Tolowa",
     "code": "tol"
   },
@@ -27187,11 +27558,11 @@ val iso639_3 = """
     "code": "tpa"
   },
   {
-    "name": "Azoyú Me'phaa",
+    "name": "Azoyú Tlapanec",
     "code": "tpc"
   },
   {
-    "name": "Azoyú Tlapanec",
+    "name": "Azoyú Me'phaa",
     "code": "tpc"
   },
   {
@@ -27219,11 +27590,11 @@ val iso639_3 = """
     "code": "tpk"
   },
   {
-    "name": "Tlacoapa Me'phaa",
+    "name": "Tlacoapa Tlapanec",
     "code": "tpl"
   },
   {
-    "name": "Tlacoapa Tlapanec",
+    "name": "Tlacoapa Me'phaa",
     "code": "tpl"
   },
   {
@@ -27267,11 +27638,11 @@ val iso639_3 = """
     "code": "tpw"
   },
   {
-    "name": "Acatepec Me'phaa",
+    "name": "Acatepec Tlapanec",
     "code": "tpx"
   },
   {
-    "name": "Acatepec Tlapanec",
+    "name": "Acatepec Me'phaa",
     "code": "tpx"
   },
   {
@@ -27412,6 +27783,10 @@ val iso639_3 = """
   },
   {
     "name": "Taroko",
+    "code": "trv"
+  },
+  {
+    "name": "Sediq",
     "code": "trv"
   },
   {
@@ -27739,6 +28114,14 @@ val iso639_3 = """
     "code": "tve"
   },
   {
+    "name": "Tugunese",
+    "code": "tvg"
+  },
+  {
+    "name": "Tulai",
+    "code": "tvi"
+  },
+  {
     "name": "Southeast Ambrym",
     "code": "tvk"
   },
@@ -27955,11 +28338,11 @@ val iso639_3 = """
     "code": "tyi"
   },
   {
-    "name": "Tai Do",
+    "name": "Tai Yo",
     "code": "tyj"
   },
   {
-    "name": "Tai Yo",
+    "name": "Tai Do",
     "code": "tyj"
   },
   {
@@ -28127,6 +28510,10 @@ val iso639_3 = """
     "code": "uge"
   },
   {
+    "name": "Kubachi",
+    "code": "ugh"
+  },
+  {
     "name": "Ugandan Sign Language",
     "code": "ugn"
   },
@@ -28147,11 +28534,11 @@ val iso639_3 = """
     "code": "uhn"
   },
   {
-    "name": "Uighur",
+    "name": "Uyghur",
     "code": "uig"
   },
   {
-    "name": "Uyghur",
+    "name": "Uighur",
     "code": "uig"
   },
   {
@@ -28279,6 +28666,14 @@ val iso639_3 = """
     "code": "ulw"
   },
   {
+    "name": "Ulwa (Nicaragua)",
+    "code": "ulw"
+  },
+  {
+    "name": "Buli",
+    "code": "uly"
+  },
+  {
     "name": "Umatilla",
     "code": "uma"
   },
@@ -28295,11 +28690,11 @@ val iso639_3 = """
     "code": "umd"
   },
   {
-    "name": "Morrobalama",
+    "name": "Umbuygamu",
     "code": "umg"
   },
   {
-    "name": "Umbuygamu",
+    "name": "Morrobalama",
     "code": "umg"
   },
   {
@@ -28383,6 +28778,10 @@ val iso639_3 = """
     "code": "unz"
   },
   {
+    "name": "Kulon",
+    "code": "uon"
+  },
+  {
     "name": "Umeda",
     "code": "upi"
   },
@@ -28423,6 +28822,10 @@ val iso639_3 = """
     "code": "urg"
   },
   {
+    "name": "Kobuka",
+    "code": "urg"
+  },
+  {
     "name": "Urhobo",
     "code": "urh"
   },
@@ -28455,11 +28858,11 @@ val iso639_3 = """
     "code": "urp"
   },
   {
-    "name": "Lehalurup",
+    "name": "Löyöp",
     "code": "urr"
   },
   {
-    "name": "Löyöp",
+    "name": "Lehalurup",
     "code": "urr"
   },
   {
@@ -28623,11 +29026,11 @@ val iso639_3 = """
     "code": "vaj"
   },
   {
-    "name": "Sekele",
+    "name": "Vasekele",
     "code": "vaj"
   },
   {
-    "name": "Vasekele",
+    "name": "Sekele",
     "code": "vaj"
   },
   {
@@ -28761,6 +29164,10 @@ val iso639_3 = """
   {
     "name": "Iduna",
     "code": "viv"
+  },
+  {
+    "name": "Bajjika",
+    "code": "vjk"
   },
   {
     "name": "Kariyarra",
@@ -28967,6 +29374,10 @@ val iso639_3 = """
     "code": "vsl"
   },
   {
+    "name": "Vedic Sanskrit",
+    "code": "vsn"
+  },
+  {
     "name": "Llengua de signes valenciana",
     "code": "vsv"
   },
@@ -29003,15 +29414,19 @@ val iso639_3 = """
     "code": "wab"
   },
   {
+    "name": "Yote",
+    "code": "wab"
+  },
+  {
     "name": "Wasco-Wishram",
     "code": "wac"
   },
   {
-    "name": "Wamesa",
+    "name": "Wondama",
     "code": "wad"
   },
   {
-    "name": "Wondama",
+    "name": "Wamesa",
     "code": "wad"
   },
   {
@@ -29199,6 +29614,10 @@ val iso639_3 = """
     "code": "wdk"
   },
   {
+    "name": "Wendat",
+    "code": "wdt"
+  },
+  {
     "name": "Wadjigu",
     "code": "wdu"
   },
@@ -29263,11 +29682,11 @@ val iso639_3 = """
     "code": "wew"
   },
   {
-    "name": "Yafi",
+    "name": "Zorop",
     "code": "wfg"
   },
   {
-    "name": "Zorop",
+    "name": "Yafi",
     "code": "wfg"
   },
   {
@@ -29567,6 +29986,10 @@ val iso639_3 = """
     "code": "wnb"
   },
   {
+    "name": "Mokati",
+    "code": "wnb"
+  },
+  {
     "name": "Wantoat",
     "code": "wnc"
   },
@@ -29623,11 +30046,11 @@ val iso639_3 = """
     "code": "wny"
   },
   {
-    "name": "Kuwema",
+    "name": "Tyaraity",
     "code": "woa"
   },
   {
-    "name": "Tyaraity",
+    "name": "Kuwema",
     "code": "woa"
   },
   {
@@ -29699,11 +30122,11 @@ val iso639_3 = """
     "code": "wpc"
   },
   {
-    "name": "Waluwarra",
+    "name": "Warluwara",
     "code": "wrb"
   },
   {
-    "name": "Warluwara",
+    "name": "Waluwarra",
     "code": "wrb"
   },
   {
@@ -29813,6 +30236,10 @@ val iso639_3 = """
   {
     "name": "Wotapuri-Katarqalai",
     "code": "wsv"
+  },
+  {
+    "name": "Matambwe",
+    "code": "wtb"
   },
   {
     "name": "Watiwa",
@@ -29939,6 +30366,10 @@ val iso639_3 = """
     "code": "wym"
   },
   {
+    "name": "Wyandot",
+    "code": "wyn"
+  },
+  {
     "name": "Wayoró",
     "code": "wyr"
   },
@@ -29983,11 +30414,11 @@ val iso639_3 = """
     "code": "xak"
   },
   {
-    "name": "Kalmyk",
+    "name": "Oirat",
     "code": "xal"
   },
   {
-    "name": "Oirat",
+    "name": "Kalmyk",
     "code": "xal"
   },
   {
@@ -30091,11 +30522,11 @@ val iso639_3 = """
     "code": "xbw"
   },
   {
-    "name": "Batjala",
+    "name": "Batyala",
     "code": "xby"
   },
   {
-    "name": "Batyala",
+    "name": "Batjala",
     "code": "xby"
   },
   {
@@ -30115,11 +30546,11 @@ val iso639_3 = """
     "code": "xcg"
   },
   {
-    "name": "Chemakum",
+    "name": "Chimakum",
     "code": "xch"
   },
   {
-    "name": "Chimakum",
+    "name": "Chemakum",
     "code": "xch"
   },
   {
@@ -30181,6 +30612,10 @@ val iso639_3 = """
   {
     "name": "Kwandu",
     "code": "xdo"
+  },
+  {
+    "name": "Kaitag",
+    "code": "xdq"
   },
   {
     "name": "Malayic Dayak",
@@ -30259,11 +30694,11 @@ val iso639_3 = """
     "code": "xgl"
   },
   {
-    "name": "Dharumbal",
+    "name": "Guwinmal",
     "code": "xgm"
   },
   {
-    "name": "Guwinmal",
+    "name": "Dharumbal",
     "code": "xgm"
   },
   {
@@ -30293,6 +30728,10 @@ val iso639_3 = """
   {
     "name": "Khetrani",
     "code": "xhe"
+  },
+  {
+    "name": "Middle Khmer (1400 to 1850 CE)",
+    "code": "xhm"
   },
   {
     "name": "Xhosa",
@@ -30341,6 +30780,10 @@ val iso639_3 = """
   {
     "name": "Indus Valley Language",
     "code": "xiv"
+  },
+  {
+    "name": "Shiwa",
+    "code": "xiw"
   },
   {
     "name": "Xipaya",
@@ -30392,6 +30835,10 @@ val iso639_3 = """
   },
   {
     "name": "Kaco'",
+    "code": "xkk"
+  },
+  {
+    "name": "Kachok",
     "code": "xkk"
   },
   {
@@ -30583,11 +31030,11 @@ val iso639_3 = """
     "code": "xmu"
   },
   {
-    "name": "Antankarana Malagasy",
+    "name": "Tankarana Malagasy",
     "code": "xmv"
   },
   {
-    "name": "Tankarana Malagasy",
+    "name": "Antankarana Malagasy",
     "code": "xmv"
   },
   {
@@ -30596,6 +31043,10 @@ val iso639_3 = """
   },
   {
     "name": "Maden",
+    "code": "xmx"
+  },
+  {
+    "name": "Salawati",
     "code": "xmx"
   },
   {
@@ -30671,11 +31122,11 @@ val iso639_3 = """
     "code": "xny"
   },
   {
-    "name": "Kenzi",
+    "name": "Mattoki",
     "code": "xnz"
   },
   {
-    "name": "Mattoki",
+    "name": "Kenzi",
     "code": "xnz"
   },
   {
@@ -30727,11 +31178,11 @@ val iso639_3 = """
     "code": "xpa"
   },
   {
-    "name": "Northeastern Tasmanian",
+    "name": "Pyemmairrener",
     "code": "xpb"
   },
   {
-    "name": "Pyemmairrener",
+    "name": "Northeastern Tasmanian",
     "code": "xpb"
   },
   {
@@ -30759,11 +31210,11 @@ val iso639_3 = """
     "code": "xpg"
   },
   {
-    "name": "North Midlands Tasmanian",
+    "name": "Tyerrenoterpanner",
     "code": "xph"
   },
   {
-    "name": "Tyerrenoterpanner",
+    "name": "North Midlands Tasmanian",
     "code": "xph"
   },
   {
@@ -30819,27 +31270,27 @@ val iso639_3 = """
     "code": "xpu"
   },
   {
-    "name": "Northern Tasmanian",
-    "code": "xpv"
-  },
-  {
     "name": "Tommeginne",
     "code": "xpv"
   },
   {
-    "name": "Northwestern Tasmanian",
-    "code": "xpw"
+    "name": "Northern Tasmanian",
+    "code": "xpv"
   },
   {
     "name": "Peerapper",
     "code": "xpw"
   },
   {
-    "name": "Southwestern Tasmanian",
-    "code": "xpx"
+    "name": "Northwestern Tasmanian",
+    "code": "xpw"
   },
   {
     "name": "Toogee",
+    "code": "xpx"
+  },
+  {
+    "name": "Southwestern Tasmanian",
     "code": "xpx"
   },
   {
@@ -31091,11 +31542,11 @@ val iso639_3 = """
     "code": "xuj"
   },
   {
-    "name": "Ngunawal",
+    "name": "Nunukul",
     "code": "xul"
   },
   {
-    "name": "Nunukul",
+    "name": "Ngunawal",
     "code": "xul"
   },
   {
@@ -31431,6 +31882,10 @@ val iso639_3 = """
     "code": "ycp"
   },
   {
+    "name": "Yilan Creole",
+    "code": "ycr"
+  },
+  {
     "name": "Yanda",
     "code": "yda"
   },
@@ -31495,6 +31950,10 @@ val iso639_3 = """
     "code": "yev"
   },
   {
+    "name": "Yeri",
+    "code": "yev"
+  },
+  {
     "name": "Yeyi",
     "code": "yey"
   },
@@ -31512,6 +31971,10 @@ val iso639_3 = """
   },
   {
     "name": "Yagomi",
+    "code": "ygm"
+  },
+  {
+    "name": "Tanda",
     "code": "ygm"
   },
   {
@@ -31591,11 +32054,11 @@ val iso639_3 = """
     "code": "yim"
   },
   {
-    "name": "Riang Lai",
+    "name": "Yinchia",
     "code": "yin"
   },
   {
-    "name": "Yinchia",
+    "name": "Riang Lai",
     "code": "yin"
   },
   {
@@ -31643,6 +32106,10 @@ val iso639_3 = """
     "code": "ykg"
   },
   {
+    "name": "Khamnigan Mongol",
+    "code": "ykh"
+  },
+  {
     "name": "Yoke",
     "code": "yki"
   },
@@ -31667,6 +32134,10 @@ val iso639_3 = """
     "code": "yko"
   },
   {
+    "name": "Iyasa",
+    "code": "yko"
+  },
+  {
     "name": "Yekora",
     "code": "ykr"
   },
@@ -31687,11 +32158,19 @@ val iso639_3 = """
     "code": "yla"
   },
   {
+    "name": "Ulwa (Papua New Guinea)",
+    "code": "yla"
+  },
+  {
     "name": "Yaleba",
     "code": "ylb"
   },
   {
     "name": "Yele",
+    "code": "yle"
+  },
+  {
+    "name": "Yeli Dnye",
     "code": "yle"
   },
   {
@@ -31727,11 +32206,11 @@ val iso639_3 = """
     "code": "ylu"
   },
   {
-    "name": "Nyâlayu",
+    "name": "Nyelâyu",
     "code": "yly"
   },
   {
-    "name": "Nyelâyu",
+    "name": "Nyâlayu",
     "code": "yly"
   },
   {
@@ -31813,6 +32292,10 @@ val iso639_3 = """
   {
     "name": "Aluo",
     "code": "yna"
+  },
+  {
+    "name": "Yamben",
+    "code": "ynb"
   },
   {
     "name": "Yandruwandha",
@@ -32371,6 +32854,10 @@ val iso639_3 = """
     "code": "zca"
   },
   {
+    "name": "Las Delicias Zapotec",
+    "code": "zcd"
+  },
+  {
     "name": "Central Hongshuihe Zhuang",
     "code": "zch"
   },
@@ -32389,6 +32876,10 @@ val iso639_3 = """
   {
     "name": "Eastern Hongshuihe Zhuang",
     "code": "zeh"
+  },
+  {
+    "name": "Zeem",
+    "code": "zem"
   },
   {
     "name": "Zenaga",
@@ -32437,6 +32928,10 @@ val iso639_3 = """
   {
     "name": "Zhire",
     "code": "zhi"
+  },
+  {
+    "name": "Kurdish Sign Language",
+    "code": "zhk"
   },
   {
     "name": "Nong Zhuang",
@@ -32559,6 +33054,10 @@ val iso639_3 = """
     "code": "zlq"
   },
   {
+    "name": "Zul",
+    "code": "zlu"
+  },
+  {
     "name": "Manda (Australia)",
     "code": "zma"
   },
@@ -32607,11 +33106,11 @@ val iso639_3 = """
     "code": "zml"
   },
   {
-    "name": "Marimanindji",
+    "name": "Marramaninyshi",
     "code": "zmm"
   },
   {
-    "name": "Marramaninyshi",
+    "name": "Marimanindji",
     "code": "zmm"
   },
   {
@@ -32624,6 +33123,10 @@ val iso639_3 = """
   },
   {
     "name": "Mpuono",
+    "code": "zmp"
+  },
+  {
+    "name": "Mbuun",
     "code": "zmp"
   },
   {
@@ -32947,11 +33450,11 @@ val iso639_3 = """
     "code": "zwa"
   },
   {
-    "name": "No linguistic content",
+    "name": "Not applicable",
     "code": "zxx"
   },
   {
-    "name": "Not applicable",
+    "name": "No linguistic content",
     "code": "zxx"
   },
   {
@@ -32991,16 +33494,16 @@ val iso639_3 = """
     "code": "zza"
   },
   {
-    "name": "Zaza",
+    "name": "Zazaki",
     "code": "zza"
   },
   {
-    "name": "Zazaki",
+    "name": "Zaza",
     "code": "zza"
   },
   {
     "name": "Zuojiang Zhuang",
     "code": "zzj"
   }
-]    
+]
 """.trimIndent()
